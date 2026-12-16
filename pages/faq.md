@@ -8,7 +8,7 @@ permalink: /faq/
 <div class="faq-list">
   <details open>
     <summary>What is Battery Social Club?</summary>
-    <p>Hahahahahahah.Battery Social Club is a community and resource hub for people interested in battery technology, energy storage, and the organizations shaping the industry.</p>
+    <p>Battery Social Club is a community and resource hub for people interested in battery technology, energy storage, and the organizations shaping the industry.</p>
   </details>
   <details>
     <summary>Who is the club for?</summary>
